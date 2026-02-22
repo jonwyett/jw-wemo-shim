@@ -1,0 +1,35 @@
+{
+  "name": "jw-wemo-shim",
+  "version": "1.0.0",
+  "description": "A stable, local-network-only control layer for Belkin Wemo smart plugs and switches",
+  "main": "index.js",
+  "files": [
+    "cli.js",
+    "example.js",
+    "index.js",
+    "lib/",
+    "docs/",
+    "test-*.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node -e \"console.log('No tests specified')\""
+  },
+  "author": "Jonathan Wyett",
+  "license": "ISC",
+  "keywords": [
+    "wemo",
+    "belkin",
+    "smart-home",
+    "ssdp",
+    "iot",
+    "home-automation"
+  ],
+  "dependencies": {
+    "ip": "^2.0.1",
+    "node-ssdp": "^4.0.1",
+    "wemo-client": "^0.15.0",
+    "xml2js": "^0.6.2"
+  }
+}
